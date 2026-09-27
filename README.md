@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋, I'm Victor Tavares
 
-<!--
-**Victor-Siilva/Victor-Siilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Junior Front-End Software Engineer**  
+🇧🇷 Brazil
 
-Here are some ideas to get you started:
+I build responsive web interfaces and pratical projects using HTLM, CSS, JavaScript and React, always learning, improving and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+
+---
+
+## 🚀 Philosophy
+
+> _"One man's trash is another man's treasure"_
+
+---
